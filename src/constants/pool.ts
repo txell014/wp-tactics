@@ -41,8 +41,8 @@ export const TRAIL_LIFETIME_MS = 2000;
 export const TRAIL_TICK_MS = 50;
 
 // ─── Animació ────────────────────────────────────────────────────────────────
-export const PATH_CURVE = 0.3;
-export const BALL_CURVE = 0.4;
+export const PATH_CURVE = 0.07;
+export const BALL_CURVE = 0.13;
 /** La pilota va de (x,y) a (x+dx, y+dy) i torna durant una finta. */
 export const FAKE_OFFSET = { x: 0, y: 8 };
 export const FAKE_CYCLES = 2;
